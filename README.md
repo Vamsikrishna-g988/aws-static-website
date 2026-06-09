@@ -16,9 +16,9 @@ This project is a simple static website developed using HTML, CSS, and JavaScrip
 
 ## Project Structure
 aws-static-website/
-├── index.html
-├── style.css
-├── script.js
+- index.html
+- style.css
+- script.js
 
 ## Deployment Steps
 1. Create an S3 bucket.
